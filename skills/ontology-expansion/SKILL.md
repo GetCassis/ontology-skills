@@ -31,8 +31,8 @@ and modeling guide, including the ontology's `AGENTS.md` when present. In a
 Cassis checkout that file is the managed modeling guide: `cassis context fmt`
 brings it to the installed CLI's version, and an older copy predates rules
 such as stored values in `enum_values` and leaving warehouse comments uncopied.
-When the warehouse is connected, `cassis schema pull` writes its current schema
-into the context directory (`.schema.json`, gitignored, with keys, foreign keys
+`cassis schema pull` writes the project's current schema, as read from a
+connected warehouse or an uploaded DDL file, into the context directory (`.schema.json`, gitignored, with keys, foreign keys
 and view definitions): the physical layer to extend from. Discover
 the actual ontology path and format from the checkout rather than assuming a
 new layout. Use the modeling guidance already available; missing credentials
