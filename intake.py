@@ -50,8 +50,9 @@ documentation — point the kit at what you already have, in any shape.
 
 1. Schema export — a file listing every table and column in the warehouse
    (information-schema export, schema.json, or the .schema.json that
-   `cassis schema pull` writes for a warehouse already connected to
-   Cassis). Mandatory.                                          --schema
+   `cassis schema pull` writes for a Cassis project, whether its schema
+   came from a connected warehouse or an uploaded DDL file).
+   Mandatory.                                                   --schema
 2. Transformation repo — the dbt project, a docs export of it, or another
    layout that keeps one file per table, such as SQLMesh.
    Strongly recommended: defining SQL is where grain, join and unit
